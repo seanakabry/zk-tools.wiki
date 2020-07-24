@@ -2,7 +2,7 @@
 
 [`open.kmmacros`](https://raw.githubusercontent.com/seanakabry/zk-tools/master/kmmacros/open.kmmacros)
 
-Opens the file or folder in a specified directory with a name containing the currently selected text. The intended use case is a UID scheme for documents and folders outside the Zettelkasten; as such, the macro expects that only one file or folder will match the search string.
+Opens the file or folder in a specified directory with a name containing the currently selected text. The intended use case is a UID scheme for documents and folders outside the wiki/Zettelkästen; as such, the macro expects that only one file or folder will match the search string.
 
 As an example, a daily/diary note might contain a line like:
 
