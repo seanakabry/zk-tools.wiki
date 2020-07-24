@@ -1,6 +1,6 @@
 # Find and replace
 
-[`find-replace.kmmacros`](https://raw.githubusercontent.com/seanakabry/zk-tools/master/kmmacros/find-replace.kmmacros) (with backups)
+[`find-replace.kmmacros`](https://raw.githubusercontent.com/seanakabry/zk-tools/master/kmmacros/find-replace.kmmacros) (with backups)<br>
 [`find-replace-nb.kmmacros`](https://raw.githubusercontent.com/seanakabry/zk-tools/master/kmmacros/find-replace-nb.kmmacros) (without backups)
 
 Performs a find and replace operation on the content but not the titles of all notes.

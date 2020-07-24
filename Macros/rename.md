@@ -1,6 +1,6 @@
-# Rename note and update [[wikilinks]] to it
+# Rename note and update `[[wikilinks]]` to it
 
-[`rename.kmmacros`](https://raw.githubusercontent.com/seanakabry/zk-tools/master/kmmacros/rename.kmmacros) (with backups)
+[`rename.kmmacros`](https://raw.githubusercontent.com/seanakabry/zk-tools/master/kmmacros/rename.kmmacros) (with backups)<br>
 [`rename-nb.kmmacros`](https://raw.githubusercontent.com/seanakabry/zk-tools/master/kmmacros/rename-nb.kmmacros) (without backups)
 
 Renames a specified note and performs a find and replace operation on the content of all notes to update [[wikilinks]] to the renamed note.

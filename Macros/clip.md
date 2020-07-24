@@ -1,6 +1,6 @@
 # Clip highlighted text in Firefox
 
-[`clip.kmmacros`](https://raw.githubusercontent.com/seanakabry/zk-tools/master/kmmacros/clip.kmmacros)
+[`clip.kmmacros`](https://raw.githubusercontent.com/seanakabry/zk-tools/master/kmmacros/clip.kmmacros)<br>
 [`clip-annotate.kmmacros`](https://raw.githubusercontent.com/seanakabry/zk-tools/master/kmmacros/clip-annotate.kmmacros)
 
 Copies the currently selected text in Firefox to a text file, with metadata, optionally with an annotation.
