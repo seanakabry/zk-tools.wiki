@@ -7,23 +7,23 @@ This wiki contains:
 
 ## Macros
 
-*	[Append UIDs to Finder selection](append-uid)<br>
+*	[`append-uid` Append UIDs to Finder selection](append-uid)<br>
 	Appends UIDs in the pattern ` (YYYYMMddHHmm)` to the names of the files and/or folders selected in Finder.
 
-*	[Back up notes](back-up)<br>
+*	[`back-up` Back up notes](back-up)<br>
 	Copies all notes to a timestamped backup directory.
 
-*	[Clip highlighted text in Firefox](clip)<br>
+*	[`clip` Clip highlighted text in Firefox](clip)<br>
 	Copies the currently selected text in Firefox to a text file, with metadata, optionally with an annotation.
 
-*	[Insert UID](uid)<br>
+*	[`uid` Insert UID](uid)<br>
 	Inserts a UID in the pattern `YYYYMMddHHmm` at the cursor.
 
-*	[Find and replace](find-replace)<br>
+*	[`find-replace` Find and replace](find-replace)<br>
 	Performs a find and replace operation on the content but not the titles of all notes.
 
-*	[Open file or folder by UID](open)<br>
+*	[`open` Open file or folder by UID](open)<br>
 	Opens a file or folder outside the Zettelkasten, interpreting the currently highlighted text as a UID.
 
-*	[Rename note and update `[[wikilinks]]` to it](rename)<br>
+*	[`rename` Rename note and update `[[wikilinks]]` to it](rename)<br>
 	Renames a specified note and performs a find and replace operation on the content of all notes to update `[[wikilinks]]` to the renamed note.
