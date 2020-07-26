@@ -7,4 +7,5 @@
 	*	[open](open)
 	*	[rename](rename)
 	*	[uid](uid)
+	*	[wikilink](wikilink)
 *	[Shell Scripting Resources](Shell-Scripting-Resources)
