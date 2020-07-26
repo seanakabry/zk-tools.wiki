@@ -2,7 +2,7 @@
 
 [`uid.kmmacros`](https://raw.githubusercontent.com/seanakabry/zk-tools/master/kmmacros/uid.kmmacros)
 
-Inserts a UID in the pattern `YYYYMMddHHmm` at the cursor.
+Inserts a new UID in the pattern `YYYYMMddHHmm` at the cursor.
 
 This macro uses a global Keyboard Maestro variable, `Last UID`, shared with a number of other macros in this repository so that UIDs assigned in rapid succession (more than one in a given clock minute) don't clash.
 

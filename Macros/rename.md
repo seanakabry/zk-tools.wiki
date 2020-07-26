@@ -84,6 +84,7 @@ done
 
 | Version | Date | Changes |
 | :------ | :--- | :------ |
+| 1.08 | 2020-07-26 | Use `zsh` glob qualifiers |
 | 1.07 | 2020-07-24 | Remove default triggers; use simpler macro names |
 | 1.06 | 2020-07-23 | Fix syntax in backups file path; clean up variable names |
 | 1.05 | 2020-07-23 | Fix quoting to account for spaces in KM variables |
