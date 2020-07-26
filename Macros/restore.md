@@ -25,4 +25,5 @@ echo "${KMVAR_Instance_Backup_to_Restore##*/}"
 
 | Version | Date | Changes |
 | :------ | :--- | :------ |
+| 1.01 | 2020-07-26 | Remove unnecessary globbing |
 | 1.00 | 2020-07-26 | Initial commit |
