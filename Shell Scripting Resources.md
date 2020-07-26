@@ -5,3 +5,6 @@ If you are also new to shell scripting and want to modify the scripts in this re
 	*	[Forum: Bash Shell Script Needs a Variable Passed with Characters “Escaped”](https://forum.keyboardmaestro.com/t/bash-shell-script-needs-a-variable-passed-with-characters-escaped/14130)
 *	[Greg's Wiki](https://mywiki.wooledge.org/EnglishFrontPage) (particularly, [Using `find`](http://mywiki.wooledge.org/UsingFind))
 *	[`zsh` Manual: Expansion](http://zsh.sourceforge.net/Doc/Release/Expansion.html) (particularly, [Glob Qualifiers](http://zsh.sourceforge.net/Doc/Release/Expansion.html#Glob-Qualifiers))
+*	StackExchange:
+	*	[Is it possible to escape regex metacharacters reliably with `sed`?](https://stackoverflow.com/q/29613304)
+	*	[Most robust way to list every basename in a directory, sorted by modification date?](https://unix.stackexchange.com/q/600268/424322)

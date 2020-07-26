@@ -1,21 +1,17 @@
-# Restore a backup
+# Restore notes from a backup
 
 [`restore.kmmacros`](https://raw.githubusercontent.com/seanakabry/zk-tools/master/kmmacros/restore.kmmacros)
 
-Restores a specified backup of the notes directory.
-
-The macro uses Keyboard Maestro's "Trash File" action to move the current notes directory to the trash, rather than `rm` to delete it.
+Restores notes from a specified backup, such as to undo a recent find-replace operation. The notes in the backup directory are effectively overwrite-copied into the notes directory.
 
 ## Invoked Shell Script
 
 ```zsh
-# First, take a backup.
-cp -a "${KMVAR_Instance_Notes_Directory%/}" "$KMVAR_Instance_Backup_Directory/$(date "+%Y-%m-%d, %H.%M") - Before Backup Restoration"
-```
+# Take a backup.
+cp -pR "$KMVAR_Instance_Notes_Directory/" "$KMVAR_Instance_Backup_Directory/$(date "+%Y-%m-%d, %H.%M") - Before Backup Restoration/"
 
-```zsh
-# Restore the chosen backup.
-cp -a "${KMVAR_Instance_Backup_to_Restore%/}" "${KMVAR_Instance_Notes_Directory%/}"
+# Restore notes from the chosen backup.
+cp -pR "$KMVAR_Instance_Backup_to_Restore"/* "$KMVAR_Instance_Notes_Directory"
 
 # Fetch the folder name for the success notification.
 echo "${KMVAR_Instance_Backup_to_Restore##*/}"
@@ -25,5 +21,4 @@ echo "${KMVAR_Instance_Backup_to_Restore##*/}"
 
 | Version | Date | Changes |
 | :------ | :--- | :------ |
-| 1.01 | 2020-07-26 | Remove unnecessary globbing; add success notification |
 | 1.00 | 2020-07-26 | Initial commit |

@@ -25,8 +25,8 @@ This wiki contains:
 *	[`rename` Rename note and update `[[wikilinks]]` to it](rename)<br>
 	Renames a specified note and performs a find and replace operation on the content of all notes to update `[[wikilinks]]` to the renamed note.
 
-*	[`restore` Restore a backup](restore)<br>
-	Restores a specified backup of the notes directory.
+*	[`restore` Restore notes from a backup](restore)<br>
+	Restores notes from a specified backup, such as to undo a recent find-replace operation.
 
 *	[`uid` Insert UID](uid)<br>
 	Inserts a new UID in the pattern `YYYYMMddHHmm` at the cursor.
