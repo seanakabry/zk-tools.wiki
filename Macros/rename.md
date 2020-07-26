@@ -85,6 +85,7 @@ done
 
 | Version | Date | Changes |
 | :------ | :--- | :------ |
+| 1.10 | 2020-07-26 | Add success notifications |
 | 1.09 | 2020-07-26 | Add missing shebangs; list all notes recursively |
 | 1.08 | 2020-07-26 | Use `zsh` glob qualifiers |
 | 1.07 | 2020-07-24 | Remove default triggers; use simpler macro names |

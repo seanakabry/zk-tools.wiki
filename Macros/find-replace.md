@@ -37,6 +37,7 @@ done
 
 | Version | Date | Changes |
 | :------ | :--- | :------ |
+| 1.05 | 2020-07-26 | Add success notifications |
 | 1.04 | 2020-07-24 | Remove default triggers; use simpler macro names |
 | 1.03 | 2020-07-23 | Use consistent variable names |
 | 1.02 | 2020-07-08 | Update modification times by default |
