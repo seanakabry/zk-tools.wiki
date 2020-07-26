@@ -33,8 +33,9 @@ Links:
 Compile a list of all notes:
 
 ```zsh
+#!/usr/bin/env zsh -f
 cd "$KMVAR_Instance_Notes_Directory"
-ls -t | sed -e 's/.[^.]*$//'
+print -rC1 -- **/*(N-om:t:r)
 ```
 
 Rename the note and update `[[wikilinks]]` to it, taking backups:
@@ -84,6 +85,7 @@ done
 
 | Version | Date | Changes |
 | :------ | :--- | :------ |
+| 1.09 | 2020-07-26 | Add missing shebangs; list all notes recursively |
 | 1.08 | 2020-07-26 | Use `zsh` glob qualifiers |
 | 1.07 | 2020-07-24 | Remove default triggers; use simpler macro names |
 | 1.06 | 2020-07-23 | Fix syntax in backups file path; clean up variable names |
