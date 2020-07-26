@@ -6,6 +6,7 @@
 	*	[find-replace](find-replace)
 	*	[open](open)
 	*	[rename](rename)
+	*	[restore](restore)
 	*	[uid](uid)
 	*	[wikilink](wikilink)
 *	[Shell Scripting Resources](Shell-Scripting-Resources)

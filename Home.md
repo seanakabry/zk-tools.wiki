@@ -16,9 +16,6 @@ This wiki contains:
 *	[`clip` Clip highlighted text in Firefox](clip)<br>
 	Copies the currently selected text in Firefox to a text file, with metadata, optionally with an annotation.
 
-*	[`uid` Insert UID](uid)<br>
-	Inserts a new UID in the pattern `YYYYMMddHHmm` at the cursor.
-
 *	[`find-replace` Find and replace](find-replace)<br>
 	Performs a find and replace operation on the content but not the titles of all notes.
 
@@ -27,6 +24,12 @@ This wiki contains:
 
 *	[`rename` Rename note and update `[[wikilinks]]` to it](rename)<br>
 	Renames a specified note and performs a find and replace operation on the content of all notes to update `[[wikilinks]]` to the renamed note.
+
+*	[`restore` Restore a backup](restore)<br>
+	Restores a specified backup of the notes directory.
+
+*	[`uid` Insert UID](uid)<br>
+	Inserts a new UID in the pattern `YYYYMMddHHmm` at the cursor.
 
 *	[`wikilink` Insert wikilink](wikilink)<br>
 	Inserts a `[[wikilink]]` to a note identified using an auto-completing search.
