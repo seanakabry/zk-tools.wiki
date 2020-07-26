@@ -74,7 +74,9 @@ grep -rl "\[\[$KMVAR_Instance_Old_Title\]\]" . | while read -r f ; do
 	# Uncomment the commented lines in the following block if you prefer that the modification times of notes containing wikilinks are *not* updated. These lines save the modification timestamp against an empty temporary file. An alternative method would be to use `stat` to save the modification time to a variable.
 	# touch "$f.temp"
 	# touch -r "$f" "$f.temp"
-	sed -i "" "s|\[\[$KMVAR_Instance_Old_Title\]\]|\[\[$KMVAR_Instance_New_Title\]\]|g" "$f"
+	old_escaped=$(sed 's/[^^]/[&]/g; s/\^/\\^/g' <<<"$KMVAR_Instance_Old_Title")
+	new_escaped=$(sed 's/[&/\]/\\&/g' <<<"$KMVAR_Instance_New_Title")
+	sed -i "" "s/\[\[$old_escaped\]\]/\[\[$new_escaped\]\]/g" "$f"
 	# touch -r "$f.temp" "$f"
 	# rm "$f.temp"
 
@@ -85,6 +87,7 @@ done
 
 | Version | Date | Changes |
 | :------ | :--- | :------ |
+| 1.11 | 2020-07-26 | Escape regex metacharacters before feeding `sed` |
 | 1.10 | 2020-07-26 | Add success notifications |
 | 1.09 | 2020-07-26 | Add missing shebangs; list all notes recursively |
 | 1.08 | 2020-07-26 | Use `zsh` glob qualifiers |

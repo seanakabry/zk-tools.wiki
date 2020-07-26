@@ -26,7 +26,9 @@ grep -rl "$KMVAR_Instance_Find" . | while read -r f ; do
 	# Uncomment the commented lines in the following block if you prefer that the modification times of notes containing wikilinks are *not* updated. These lines save the modification timestamp against an empty temporary file. An alternative method would be to use `stat` to save the modification time to a variable.
 	# touch "$f.temp"
 	# touch -r "$f" "$f.temp"
-	sed -i "" "s|$KMVAR_Instance_Find|$KMVAR_Instance_Replace|g" "$f"
+	find_escaped=$(sed 's/[^^]/[&]/g; s/\^/\\^/g' <<<"$KMVAR_Instance_Find")
+	replace_escaped=$(sed 's/[&/\]/\\&/g' <<<"$KMVAR_Instance_Replace")
+	sed -i "" "s/$find_escaped/$replace_escaped/g" "$f"
 	# touch -r "$f.temp" "$f"
 	# rm "$f.temp"
 
@@ -37,6 +39,7 @@ done
 
 | Version | Date | Changes |
 | :------ | :--- | :------ |
+| 1.06 | 2020-07-26 | Escape regex metacharacters before feeding `sed` |
 | 1.05 | 2020-07-26 | Add success notifications |
 | 1.04 | 2020-07-24 | Remove default triggers; use simpler macro names |
 | 1.03 | 2020-07-23 | Use consistent variable names |
