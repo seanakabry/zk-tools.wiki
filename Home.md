@@ -32,4 +32,4 @@ This wiki contains:
 	Inserts a new UID in the pattern `YYYYMMddHHmm` at the cursor.
 
 *	[`wikilink` Insert wikilink](wikilink)<br>
-	Inserts a `[[wikilink]]` to a note identified using an auto-completing search.
+	Inserts a `[[wikilink]]` to a note identified using a list search.
