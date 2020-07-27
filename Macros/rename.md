@@ -5,9 +5,7 @@
 
 Renames a specified note and performs a find and replace operation on the content of all notes to update `[[wikilinks]]` to the renamed note.
 
-As per the [Assumptions on the README page](https://github.com/seanakabry/zk-tools#assumptions), this macro assumes that wikilinks always use the full basename (filename without extension) of the target note.
-
-If you use UID-only wikilinks, you don't want to use this macro. A principal benefit of a UID scheme is that it should obviate the need for a macro like this.
+Assumes notes are wikilinked using full basenames (filenames without extensions) rather then [UIDs](uids). That is, `[[Another Note]]` links to `Another Note.txt`, without regard to the file extension. The chief benefit of a UID scheme is to obviate the need for a macro like this.
 
 To leave the modification times of edited files as they were, uncomment the relevant lines in the invoked shell script. This might be desirable if, in your note-taking software, you sort your notes by modification time and want to see the notes you've been working on recently at the top, rather than the notes updated by this macro. Note that if The Archive is open while this macro is invoked, it won't recognise that the edited files have changed, and you may as a result end up overwriting what this macro has changed.
 

@@ -23,7 +23,7 @@ This wiki contains:
 	Opens a file or folder outside the Zettelkasten, interpreting the currently highlighted text as a UID.
 
 *	[`rename` Rename note and update `[[wikilinks]]` to it](rename)<br>
-	Renames a specified note and performs a find and replace operation on the content of all notes to update `[[wikilinks]]` to the renamed note.
+	Renames a specified note and performs a find and replace operation on the content of all notes to update `[[wikilinks]]` to the renamed note. Assumes notes are wikilinked using full basenames (filenames without extensions) rather then [UIDs](uids).
 
 *	[`restore` Restore notes from a backup](restore)<br>
 	Restores notes from a specified backup, such as to undo a recent find-replace operation.
@@ -32,7 +32,7 @@ This wiki contains:
 	Inserts a new UID in the pattern `YYYYMMddHHmm` at the cursor.
 
 *	[`wikilink` Insert wikilink](wikilink)<br>
-	Inserts a `[[wikilink]]` to a note identified using a list search. Given a target note `202007271447 Note Title.txt`, it will output: `[[202007271447 Note Title]]`.
+	Inserts a `[[wikilink]]` to a note identified using a list search. Given a target note `202007271447 Note Title.txt`, it will output: `[[202007271447 Note Title]]`
 
 *	[`wikilink-uid` Insert wikilink (UID only)](wikilink-uid)<br>
-	Inserts a `[[wikilink]]` to a note identified using a list search. Given a target note `202007271447 Note Title.txt`, it will output: `[[202007271447]]`.
+	Inserts a `[[wikilink]]` to a note identified using a list search. Given a target note `202007271447 Note Title.txt`, it will output: `[[202007271447]]`

@@ -10,4 +10,6 @@
 	*	[uid](uid)
 	*	[wikilink](wikilink)
 	*	[wikilink-uid](wikilink-uid)
+*	Scheme
+	*	[UIDs](uids)
 *	[Shell Scripting Resources](Shell-Scripting-Resources)

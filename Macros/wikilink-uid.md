@@ -4,7 +4,7 @@
 
 Inserts a `[[wikilink]]` to a note identified using a list search. Given a target note `202007271447 Note Title.txt`, it will output: `[[202007271447]]`
 
-The macro expects UIDs in the form of 12-digit numbers, and will only recognise notes with such UIDs in their names.
+The macro expects [UIDs](uids) in the form of 12-digit numbers, and will only recognise notes with such UIDs in their names.
 
 The macro recursively searches a specified directory for any file containing a UID, which need not be notes. (I use it to fetch the UIDs of files outside the Zettelkästen, alongside [`append-uid`](append-uid) and [`open`](open).)
 
