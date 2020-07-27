@@ -32,4 +32,7 @@ This wiki contains:
 	Inserts a new UID in the pattern `YYYYMMddHHmm` at the cursor.
 
 *	[`wikilink` Insert wikilink](wikilink)<br>
-	Inserts a `[[wikilink]]` to a note identified using a list search.
+	Inserts a `[[wikilink]]` to a note identified using a list search. Given a target note `202007271447 Note Title.txt`, it will output: `[[202007271447 Note Title]]`.
+
+*	[`wikilink-uid` Insert wikilink (UID only)](wikilink-uid)<br>
+	Inserts a `[[wikilink]]` to a note identified using a list search. Given a target note `202007271447 Note Title.txt`, it will output: `[[202007271447]]`.

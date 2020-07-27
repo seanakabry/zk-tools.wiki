@@ -9,4 +9,5 @@
 	*	[restore](restore)
 	*	[uid](uid)
 	*	[wikilink](wikilink)
+	*	[wikilink-uid](wikilink-uid)
 *	[Shell Scripting Resources](Shell-Scripting-Resources)
