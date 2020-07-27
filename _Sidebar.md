@@ -1,13 +1,13 @@
 *	[Home](Home)
 *	Macros
-	*	[append-uid](append-uid)
+	*	[assign](assign)
+	*	[assign-finder](assign-finder)
 	*	[back-up](back-up)
 	*	[clip](clip)
 	*	[find-replace](find-replace)
 	*	[open](open)
 	*	[rename](rename)
 	*	[restore](restore)
-	*	[uid](uid)
 	*	[wikilink](wikilink)
 	*	[wikilink-uid](wikilink-uid)
 *	Scheme

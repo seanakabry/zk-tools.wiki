@@ -6,7 +6,7 @@ Inserts a `[[wikilink]]` to a note identified using a list search. Given a targe
 
 The macro expects [UIDs](uids) in the form of 12-digit numbers, and will only recognise notes with such UIDs in their names.
 
-The macro recursively searches a specified directory for any file containing a UID, which need not be notes. (I use it to fetch the UIDs of files outside the Zettelkästen, alongside [`append-uid`](append-uid) and [`open`](open).)
+The macro recursively searches a specified directory for any file containing a UID, which need not be notes. (I use it to fetch the UIDs of files outside the Zettelkästen, alongside [`assign-finder`](assign-finder) and [`open`](open).)
 
 With thanks to Zettelkasten.de forum users [kaidoh](https://forum.zettelkasten.de/discussion/176/quick-insertion-of-links-to-other-zettels-with-type-ahead-search-using-keyboard-maestro) and [Will](https://forum.zettelkasten.de/discussion/comment/2516/#Comment_2516) for their macros, and Stéphane Chazelas for [this StackExchange answer](https://unix.stackexchange.com/a/600270/424322).
 

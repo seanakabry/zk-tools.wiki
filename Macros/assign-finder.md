@@ -1,8 +1,8 @@
-# Append UIDs to Finder selection
+# Assign UIDs to Finder selection
 
-[`append-uid.kmmacros`](https://raw.githubusercontent.com/seanakabry/zk-tools/master/kmmacros/append-uid.kmmacros)
+[`assign-finder.kmmacros`](https://raw.githubusercontent.com/seanakabry/zk-tools/master/kmmacros/assign-finder.kmmacros)
 
-Appends UIDs in the pattern ` (YYYYMMddHHmm)` to the names of the files and/or folders selected in Finder.
+Appends new UIDs in the pattern ` (YYYYMMddHHmm)` to the names of the files and/or folders selected in Finder.
 
 This macro uses a global Keyboard Maestro variable, `Last UID`, shared with a number of other macros in this repository so that UIDs assigned in rapid succession (more than one in a given clock minute) don't clash.
 
@@ -23,6 +23,7 @@ fi
 
 | Version | Date | Changes |
 | :------ | :--- | :------ |
+| 1.06 | 2020-07-27 | Rename to `assign-finder` |
 | 1.05 | 2020-07-24 | Remove default triggers; use simpler macro names |
 | 1.04 | 2020-07-23 | Use consistent variable names |
 | 1.03 | 2020-07-23 | Allow UIDs to be appended to folders as well as files |

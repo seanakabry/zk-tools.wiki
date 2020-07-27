@@ -7,8 +7,11 @@ This wiki contains:
 
 ## Macros
 
-*	[`append-uid` Append UIDs to Finder selection](append-uid)<br>
-	Appends UIDs in the pattern ` (YYYYMMddHHmm)` to the names of the files and/or folders selected in Finder.
+*	[`assign` Assign a UID](assign)<br>
+	Inserts a new UID at the cursor, in the pattern `YYYYMMddHHmm`.
+
+*	[`assign-finder` Assign UIDs to Finder selection](assign-finder)<br>
+	Appends new UIDs in the pattern ` (YYYYMMddHHmm)` to the names of the files and/or folders selected in Finder.
 
 *	[`back-up` Back up notes](back-up)<br>
 	Copies all notes to a timestamped backup directory.
@@ -27,9 +30,6 @@ This wiki contains:
 
 *	[`restore` Restore notes from a backup](restore)<br>
 	Restores notes from a specified backup, such as to undo a recent find-replace operation.
-
-*	[`uid` Insert UID](uid)<br>
-	Inserts a new UID in the pattern `YYYYMMddHHmm` at the cursor.
 
 *	[`wikilink` Insert wikilink](wikilink)<br>
 	Inserts a `[[wikilink]]` to a note identified using a list search. Given a target note `202007271447 Note Title.txt`, it will output: `[[202007271447 Note Title]]`
