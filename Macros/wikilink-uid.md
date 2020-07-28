@@ -30,6 +30,10 @@ if [[ "$KMVAR_Instance_Target_File" =~ [0-9]{12} ]]; then
 fi
 ```
 
+## Areas for Improvement
+
+*	Folder names containing a dot are mistakenly truncated at the dot.
+
 ## Changelog
 
 | Version | Date | Changes |
