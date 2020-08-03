@@ -22,6 +22,9 @@ This wiki contains:
 *	[`find-replace` Find and replace](find-replace)<br>
 	Performs a find and replace operation on the content but not the titles of all notes.
 
+*	[`ghfm` GitHub Flavoured Markdown tasks](ghfm)<br>
+	Marks a GitHub Flavoured Markdown task as done (`[x]`) or not done (`[ ]`).
+
 *	[`open` Open file or folder by UID](open)<br>
 	Opens a file or folder outside the Zettelkasten, interpreting the currently highlighted text as a UID.
 

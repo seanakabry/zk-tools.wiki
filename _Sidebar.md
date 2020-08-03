@@ -5,6 +5,7 @@
 	*	[back-up](back-up)
 	*	[clip](clip)
 	*	[find-replace](find-replace)
+	*	[ghfm](ghfm)
 	*	[open](open)
 	*	[rename](rename)
 	*	[restore](restore)
