@@ -1,6 +1,6 @@
 # Mark GitHub Flavoured Markdown task as (not) done
 
-[`ghfm-done.kmmacros`](https://raw.githubusercontent.com/seanakabry/zk-tools/master/kmmacros/ghfm-done.kmmacros)
+[`ghfm-done.kmmacros`](https://raw.githubusercontent.com/seanakabry/zk-tools/master/kmmacros/ghfm-done.kmmacros)<br>
 [`ghfm-undone.kmmacros`](https://raw.githubusercontent.com/seanakabry/zk-tools/master/kmmacros/ghfm-undone.kmmacros)
 
 Marks a GitHub Flavoured Markdown task as done (`[x]`) or not done (`[ ]`). The cursor should be on the relevant line of text.
