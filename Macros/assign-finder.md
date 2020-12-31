@@ -23,6 +23,7 @@ fi
 
 | Version | Date | Changes |
 | :------ | :--- | :------ |
+| 1.07 | 2020-12-31 | Replace `YYYY` with `yyyy` in ICU date-time pattern |
 | 1.06 | 2020-07-27 | Rename to `assign-finder` |
 | 1.05 | 2020-07-24 | Remove default triggers; use simpler macro names |
 | 1.04 | 2020-07-23 | Use consistent variable names |

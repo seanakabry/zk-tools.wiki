@@ -10,6 +10,7 @@ This macro uses a global Keyboard Maestro variable, `Last UID`, shared with a nu
 
 | Version | Date | Changes |
 | :------ | :--- | :------ |
+| 1.05 | 2020-12-31 | Replace `YYYY` with `yyyy` in ICU date-time pattern |
 | 1.04 | 2020-07-27 | Rename to `assign` |
 | 1.03 | 2020-07-24 | Remove default triggers; use simpler macro names |
 | 1.02 | 2020-07-17 | Use "Delete Past Clipboard" |

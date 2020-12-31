@@ -25,5 +25,6 @@ Keyboard Maestro has [more convenient ways](https://wiki.keyboardmaestro.com/Tok
 
 | Version | Date | Changes |
 | :------ | :--- | :------ |
+| 1.02 | 2020-12-31 | Replace `YYYY` with `yyyy` in ICU date-time pattern |
 | 1.01 | 2020-07-24 | Remove default triggers; use simpler macro names |
 | 1.00 | 2020-07-14 | Initial commit |
